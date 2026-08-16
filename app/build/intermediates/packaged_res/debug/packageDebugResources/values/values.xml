@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kotlin/MD Editor</string>
+    <string name="find_replace">Find &amp; Replace</string>
+    <string name="markdown_preview">Preview</string>
+    <string name="new_file">New</string>
+    <string name="open_file">Open</string>
+    <string name="read_only">Read-Only</string>
+    <string name="recent_files">Recent Files</string>
+    <string name="recovered_content">Unsaved changes were recovered from your last session.</string>
+    <string name="redo">Redo</string>
+    <string name="save">Save</string>
+    <string name="save_as">Save As</string>
+    <string name="undo">Undo</string>
+    <string name="version_history">Version History</string>
+    <string name="word_wrap">Word Wrap</string>
+</resources>

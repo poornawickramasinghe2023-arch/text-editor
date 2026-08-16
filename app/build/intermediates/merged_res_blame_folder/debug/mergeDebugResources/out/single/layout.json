@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.is2205.texteditor.app-mergeDebugResources-41:/layout/item_version.xml",
+        "source": "com.is2205.texteditor.app-main-44:/layout/item_version.xml"
+    },
+    {
+        "merged": "com.is2205.texteditor.app-mergeDebugResources-41:/layout/activity_main.xml",
+        "source": "com.is2205.texteditor.app-main-44:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.is2205.texteditor.app-mergeDebugResources-41:/layout/activity_editor.xml",
+        "source": "com.is2205.texteditor.app-main-44:/layout/activity_editor.xml"
+    },
+    {
+        "merged": "com.is2205.texteditor.app-mergeDebugResources-41:/layout/activity_diff_view.xml",
+        "source": "com.is2205.texteditor.app-main-44:/layout/activity_diff_view.xml"
+    },
+    {
+        "merged": "com.is2205.texteditor.app-mergeDebugResources-41:/layout/activity_version_history.xml",
+        "source": "com.is2205.texteditor.app-main-44:/layout/activity_version_history.xml"
+    }
+]
