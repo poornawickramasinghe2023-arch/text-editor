@@ -47,6 +47,8 @@ manual `findViewById` for simplicity/grading transparency.
 
 ```
 TextEditorApp/
+apk
+ -text editor.apk
 ├── build.gradle.kts, settings.gradle.kts, gradle.properties   # project-level config
 └── app/
     ├── build.gradle.kts                # dependencies (Room, java-diff-utils, Markwon)

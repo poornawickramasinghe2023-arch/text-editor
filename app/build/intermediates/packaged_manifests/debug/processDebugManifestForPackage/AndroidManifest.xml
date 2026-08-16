@@ -26,7 +26,6 @@
         android:icon="@android:drawable/ic_menu_edit"
         android:label="Text Editor"
         android:supportsRtl="true"
-        android:testOnly="true"
         android:theme="@style/Theme.AppCompat.DayNight.NoActionBar" >
         <activity
             android:name="com.is2205.texteditor.ui.MainActivity"
